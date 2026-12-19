@@ -61,7 +61,7 @@ export default function DevControllerPage() {
       {preview()}
       <select
         aria-label="Preview controller state"
-        className="fixed bottom-0 left-1/2 -translate-x-1/2 bg-bg font-mono text-xs text-muted"
+        className="controller-preview"
         value={screen}
         onChange={(event) => show(event.target.value as Screen)}
       >

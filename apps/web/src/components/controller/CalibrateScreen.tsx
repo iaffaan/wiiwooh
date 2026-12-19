@@ -16,11 +16,11 @@ export function CalibrateScreen({ state, onCalibrate, onContinue }: CalibratePro
           <div className="level">
             <span style={{ left: locked ? "50%" : "39%" }}>{locked ? "✓" : ""}</span>
           </div>
-          <span className="text-teal-400">{locked ? "AXIS LOCKED" : "CENTER THE BUBBLE"}</span>
+          <span className="text-[var(--mint)]">{locked ? "AXIS LOCKED" : "CENTER THE BUBBLE"}</span>
         </div>
         <div className="readout">
           <span className="indicator">
-            <span className={locked ? "text-teal-400" : "text-muted"}>●</span>{" "}
+            <span className={locked ? "text-[var(--mint)]" : "text-muted"}>●</span>{" "}
             {locked ? "Calibrated" : "Not calibrated"}
           </span>
           <h2>{locked ? "Level locked" : "Hold phone level at TV"}</h2>
